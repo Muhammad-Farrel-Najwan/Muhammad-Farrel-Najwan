@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" role="img" aria-label="Classifieds — next on the shelf">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4ECD8"/>
+      <stop offset="60%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#E8D7B4"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m"><feFuncA type="linear" slope="0.085"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#8B6F47" stroke-width="0.45" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="coffee">
+      <stop offset="68%" stop-color="#8B6F47" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#8B6F47" stop-opacity="0.24"/>
+      <stop offset="93%" stop-color="#A64B2A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8B6F47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    
+  <rect width="880" height="148" fill="url(#paper)"/>
+  <rect width="880" height="148" fill="url(#hatch)"/>
+  <rect width="880" height="148" filter="url(#grain)"/>
+    
+  <rect x="10" y="10" width="860" height="128" fill="none" stroke="#2B2318" stroke-width="2.2" stroke-dasharray="7 5"/>
+  <rect x="16" y="16" width="848" height="116" fill="none" stroke="#8B6F47" stroke-width="0.9" stroke-dasharray="7 5"/>
+  <g fill="#A64B2A">
+    <path d="M16 30 l0 -14 l14 0 l-8 8 z"/>
+    <path d="M864 30 l0 -14 l-14 0 l8 8 z"/>
+    <path d="M16 118 l0 14 l14 0 l-8 -8 z"/>
+    <path d="M864 118 l0 14 l-14 0 l8 -8 z"/>
+  </g>
+    <line x1="10" y1="24" x2="870" y2="24" stroke="#A64B2A" stroke-width="1" stroke-dasharray="6 5"/>
+    <text x="440" y="18" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" letter-spacing="2" fill="#A64B2A">✂  TEAR ALONG DOTTED LINE  ✂</text>
+    <text x="40" y="58" font-family="'Courier New',monospace" font-size="11" letter-spacing="1.6" fill="#8B6F47">CLASSIFIEDS  ·  № 03  ·  SPACE RESERVED</text>
+    <text x="40" y="94" font-family="Georgia,'Times New Roman',serif" font-size="24" font-weight="bold" fill="#2B2318">Next on the shelf</text>
+    <text x="40" y="120" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="14" fill="#8B6F47">Sedang ditulis. Kalau ada project baru yang benar-benar jadi, entri ini diganti — bukan diisi project bayangan.</text>
+    <g transform="translate(780,88) rotate(-10)">
+      <rect x="-62" y="-17" width="124" height="34" fill="none" stroke="#A64B2A" stroke-width="1.8" stroke-dasharray="4 2"/>
+      <text y="4" text-anchor="middle" font-family="'Courier New',monospace" font-size="10.5" font-weight="bold" letter-spacing="1" fill="#A64B2A">COMING SOON</text>
+    </g>
+  </svg>

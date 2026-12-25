@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="880" height="198" role="img" aria-label="Vintage library index card">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4ECD8"/>
+      <stop offset="60%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#E8D7B4"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m"><feFuncA type="linear" slope="0.085"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#8B6F47" stroke-width="0.45" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="coffee">
+      <stop offset="68%" stop-color="#8B6F47" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#8B6F47" stop-opacity="0.24"/>
+      <stop offset="93%" stop-color="#A64B2A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8B6F47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    
+  <rect width="880" height="198" fill="url(#paper)"/>
+  <rect width="880" height="198" fill="url(#hatch)"/>
+  <rect width="880" height="198" filter="url(#grain)"/>
+    
+  <rect x="9" y="9" width="862" height="180" fill="none" stroke="#2B2318" stroke-width="2.2"/>
+  <rect x="15" y="15" width="850" height="168" fill="none" stroke="#8B6F47" stroke-width="0.9"/>
+  <g fill="#A64B2A">
+    <path d="M15 29 l0 -14 l14 0 l-8 8 z"/>
+    <path d="M865 29 l0 -14 l-14 0 l8 8 z"/>
+    <path d="M15 169 l0 14 l14 0 l-8 -8 z"/>
+    <path d="M865 169 l0 14 l-14 0 l8 -8 z"/>
+  </g>
+    <circle cx="440" cy="26" r="7" fill="#D8C6A2" stroke="#8B6F47" stroke-width="1"/>
+    <line x1="96" y1="52" x2="96" y2="180" stroke="#A64B2A" stroke-width="1.2" opacity="0.55"/>
+    <line x1="26" y1="96" x2="854" y2="96" stroke="#8B6F47" stroke-width="0.7" opacity="0.45"/><line x1="26" y1="126" x2="854" y2="126" stroke="#8B6F47" stroke-width="0.7" opacity="0.45"/><line x1="26" y1="156" x2="854" y2="156" stroke="#8B6F47" stroke-width="0.7" opacity="0.45"/>
+    <text x="40" y="45" font-family="'Courier New',monospace" font-size="11" letter-spacing="1.4" fill="#8B6F47">LIBRARY INDEX CARD  ·  NO. 434251078  ·  FILED UNDER: INFORMATICS / QA &amp; DOCS</text>
+    <text x="40" y="84" font-family="'Courier New',monospace" font-size="14" fill="#2B2318"><tspan font-weight="bold">Name</tspan>    : Muhammad Farrel Najwan</text>
+    <text x="40" y="114" font-family="'Courier New',monospace" font-size="14" fill="#2B2318"><tspan font-weight="bold">Base</tspan>     : Indonesia  ·  Method: Build → test → document → repeat</text>
+    <text x="40" y="144" font-family="'Courier New',monospace" font-size="14" fill="#2B2318"><tspan font-weight="bold">Tools</tspan>    : PHP · Laravel 13 · PostgreSQL · MySQL · Docker · PHPUnit</text>
+    <text x="40" y="174" font-family="'Courier New',monospace" font-size="14" fill="#A64B2A"><tspan font-weight="bold">Motto</tspan>    : Tulis yang jujur, uji yang dibuat, simpan catatannya.</text>
+  </svg>

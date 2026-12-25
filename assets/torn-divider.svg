@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 30" width="880" height="30" role="img" aria-label="Torn paper edge divider">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4ECD8"/>
+      <stop offset="60%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#E8D7B4"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m"><feFuncA type="linear" slope="0.085"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#8B6F47" stroke-width="0.45" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="coffee">
+      <stop offset="68%" stop-color="#8B6F47" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#8B6F47" stop-opacity="0.24"/>
+      <stop offset="93%" stop-color="#A64B2A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8B6F47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    <rect width="880" height="30" fill="#0D1117" opacity="0"/>
+    <path d="M0 14 L16 12 L32 16 L48 11 L64 15 L80 10 L96 14 L112 9 L128 13 L144 8 L160 12 L176 16 L192 11 L208 15 L224 10 L240 14 L256 9 L272 13 L288 8 L304 12 L320 16 L336 11 L352 15 L368 10 L384 14 L400 9 L416 13 L432 8 L448 12 L464 16 L480 11 L496 15 L512 10 L528 14 L544 9 L560 13 L576 8 L592 12 L608 16 L624 11 L640 15 L656 10 L672 14 L688 9 L704 13 L720 8 L736 12 L752 16 L768 11 L784 15 L800 10 L816 14 L832 9 L848 13 L864 8 L880 12 L880 30 L0 30 Z" fill="url(#paper)" stroke="#8B6F47" stroke-width="0.6"/>
+    <path d="M0 14 L16 12 L32 16 L48 11 L64 15 L80 10 L96 14 L112 9 L128 13 L144 8 L160 12 L176 16 L192 11 L208 15 L224 10 L240 14 L256 9 L272 13 L288 8 L304 12 L320 16 L336 11 L352 15 L368 10 L384 14 L400 9 L416 13 L432 8 L448 12 L464 16 L480 11 L496 15 L512 10 L528 14 L544 9 L560 13 L576 8 L592 12 L608 16 L624 11 L640 15 L656 10 L672 14 L688 9 L704 13 L720 8 L736 12 L752 16 L768 11 L784 15 L800 10 L816 14 L832 9 L848 13 L864 8 L880 12 L880 30 L0 30 Z" fill="url(#hatch)" opacity="0.5"/>
+    <path d="M0 14 L16 12 L32 16 L48 11 L64 15 L80 10 L96 14 L112 9 L128 13 L144 8 L160 12 L176 16 L192 11 L208 15 L224 10 L240 14 L256 9 L272 13 L288 8 L304 12 L320 16 L336 11 L352 15 L368 10 L384 14 L400 9 L416 13 L432 8 L448 12 L464 16 L480 11 L496 15 L512 10 L528 14 L544 9 L560 13 L576 8 L592 12 L608 16 L624 11 L640 15 L656 10 L672 14 L688 9 L704 13 L720 8 L736 12 L752 16 L768 11 L784 15 L800 10 L816 14 L832 9 L848 13 L864 8 L880 12 L880 30 L0 30 Z" filter="url(#grain)"/>
+    <line x1="0" y1="27" x2="880" y2="27" stroke="#8B6F47" stroke-width="1" opacity="0.7"/>
+  </svg>

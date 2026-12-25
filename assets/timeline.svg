@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 146" width="880" height="146" role="img" aria-label="Chronology of the notebook">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4ECD8"/>
+      <stop offset="60%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#E8D7B4"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m"><feFuncA type="linear" slope="0.085"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#8B6F47" stroke-width="0.45" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="coffee">
+      <stop offset="68%" stop-color="#8B6F47" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#8B6F47" stop-opacity="0.24"/>
+      <stop offset="93%" stop-color="#A64B2A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8B6F47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    
+  <rect width="880" height="146" fill="url(#paper)"/>
+  <rect width="880" height="146" fill="url(#hatch)"/>
+  <rect width="880" height="146" filter="url(#grain)"/>
+    
+  <rect x="9" y="9" width="862" height="128" fill="none" stroke="#2B2318" stroke-width="2.2"/>
+  <rect x="15" y="15" width="850" height="116" fill="none" stroke="#8B6F47" stroke-width="0.9"/>
+  <g fill="#A64B2A">
+    <path d="M15 29 l0 -14 l14 0 l-8 8 z"/>
+    <path d="M865 29 l0 -14 l-14 0 l8 8 z"/>
+    <path d="M15 117 l0 14 l14 0 l-8 -8 z"/>
+    <path d="M865 117 l0 14 l-14 0 l8 -8 z"/>
+  </g>
+    <text x="440" y="32" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" letter-spacing="2" fill="#8B6F47">CHRONOLOGY OF THE NOTEBOOK</text>
+    <line x1="80" y1="78" x2="800" y2="78" stroke="#8B6F47" stroke-width="1.6"/>
+    <line x1="80" y1="82" x2="800" y2="82" stroke="#2B2318" stroke-width="0.6" stroke-dasharray="4 3"/>
+    
+    <path d="M150 70 l8 8 l-8 8 l-8 -8 z" fill="#A64B2A"/>
+    <text x="150" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#2B2318">2025</text>
+    <text x="150" y="108" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" letter-spacing="1" fill="#A64B2A">NOTEBOOK OPENED</text>
+    <text x="150" y="126" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#8B6F47">Profile est. August 2025</text>
+  
+    <path d="M440 70 l8 8 l-8 8 l-8 -8 z" fill="#A64B2A"/>
+    <text x="440" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#2B2318">2026</text>
+    <text x="440" y="108" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" letter-spacing="1" fill="#A64B2A">LOCARENA &amp; REDSTOCK</text>
+    <text x="440" y="126" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#8B6F47">Two Laravel practicum builds</text>
+  
+    <path d="M730 70 l8 8 l-8 8 l-8 -8 z" fill="#A64B2A"/>
+    <text x="730" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#2B2318">NEXT</text>
+    <text x="730" y="108" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" font-weight="bold" letter-spacing="1" fill="#A64B2A">TO BE FILED</text>
+    <text x="730" y="126" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#8B6F47">Space reserved, no fiction</text>
+  
+  </svg>

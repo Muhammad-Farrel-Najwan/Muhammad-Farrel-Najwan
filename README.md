@@ -22,17 +22,11 @@
 >
 > *"cuman bisa pake ai"* — dulu cuma joke di bio, sekarang jadi pengingat: AI boleh bantu mengetik, tapi yang bertanggung jawab tetap manusia yang menguji. 🖋️
 
-<pre>
-┌──────────────────────────────────────────────────────────────────────────┐
-│  INDEX CARD · NO. 434251078 · FILED UNDER: INFORMATICS / QA &amp; DOCS   │
-│  Name     : Muhammad Farrel Najwan                                       │
-│  Base     : Indonesia                                                    │
-│  Method   : Build → test → document → repeat                             │
-│  Motto    : Tulis yang jujur, uji yang dibuat, simpan catatannya.        │
-└──────────────────────────────────────────────────────────────────────────┘
-</pre>
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/index-card.svg" alt="Vintage library index card" width="100%" />
 
-<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/certificate-qa.svg" alt="Certificate of testing — 65 feature and 12 unit tests" width="100%" />
+
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/torn-divider.svg" alt="Torn paper divider" width="100%" />
 
 <img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-notes.svg" alt="II. Field Notes — Now & Next" width="100%" />
 
@@ -61,7 +55,7 @@
 | **PHPUnit 12** | 65 *feature test* + 12 *unit test* | LocArena, RedStock |
 | **Git · GitHub · Railway** | Version control & deployment | Keduanya |
 
-<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/timeline.svg" alt="Chronology of the notebook" width="100%" />
 
 <img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-works.svg" alt="IV. Press Clippings — Selected Works" width="100%" />
 
@@ -77,15 +71,9 @@
 
 <br/>
 
-<pre>
-┌──────────────────────────────────────────────────────────────────────────┐
-│  CLASSIFIEDS · № 03 · NEXT ON THE SHELF                                  │
-│  Sedang ditulis. Kalau ada project baru yang sudah benar-benar jadi,     │
-│  entri ini akan diganti — bukan diisi project bayangan.                  │
-└──────────────────────────────────────────────────────────────────────────┘
-</pre>
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/classifieds.svg" alt="Classifieds — next on the shelf" width="100%" />
 
-<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/torn-divider.svg" alt="Torn paper divider" width="100%" />
 
 <img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-trail.svg" alt="V. Contribution Trail" width="100%" />
 
@@ -107,6 +95,8 @@
 
 <img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-contact.svg" alt="VI. Correspondence" width="100%" />
 
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/postcard.svg" alt="Vintage airmail postcard" width="100%" />
+
 <div align="center">
 
 *Mau ngobrol soal praktikum, testing, database, atau sekadar saling menyemangati? Kirim surat.*
@@ -120,6 +110,6 @@
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/torn-divider.svg" alt="Torn paper divider" width="100%" />
 
 <img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/colophon.svg" alt="The Farrel Chronicle colophon" width="100%" />

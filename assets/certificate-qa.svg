@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 204" width="880" height="204" role="img" aria-label="Certificate of testing">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4ECD8"/>
+      <stop offset="60%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#E8D7B4"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m"><feFuncA type="linear" slope="0.085"/></feComponentTransfer>
+    </filter>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L7 0" stroke="#8B6F47" stroke-width="0.45" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="coffee">
+      <stop offset="68%" stop-color="#8B6F47" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#8B6F47" stop-opacity="0.24"/>
+      <stop offset="93%" stop-color="#A64B2A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8B6F47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+    
+  <rect width="880" height="204" fill="url(#paper)"/>
+  <rect width="880" height="204" fill="url(#hatch)"/>
+  <rect width="880" height="204" filter="url(#grain)"/>
+    <rect x="10" y="10" width="860" height="184" fill="none" stroke="#2B2318" stroke-width="2.4"/>
+    <rect x="17" y="17" width="846" height="170" fill="none" stroke="#C9973F" stroke-width="1"/>
+    <rect x="23" y="23" width="834" height="158" fill="none" stroke="#8B6F47" stroke-width="0.7" stroke-dasharray="3 3"/>
+    <circle cx="40" cy="40" r="16" fill="none" stroke="#8B6F47" stroke-width="0.8" opacity="0.6"/><circle cx="40" cy="40" r="10" fill="none" stroke="#A64B2A" stroke-width="0.6" opacity="0.5"/><circle cx="840" cy="40" r="16" fill="none" stroke="#8B6F47" stroke-width="0.8" opacity="0.6"/><circle cx="840" cy="40" r="10" fill="none" stroke="#A64B2A" stroke-width="0.6" opacity="0.5"/><circle cx="40" cy="164" r="16" fill="none" stroke="#8B6F47" stroke-width="0.8" opacity="0.6"/><circle cx="40" cy="164" r="10" fill="none" stroke="#A64B2A" stroke-width="0.6" opacity="0.5"/><circle cx="840" cy="164" r="16" fill="none" stroke="#8B6F47" stroke-width="0.8" opacity="0.6"/><circle cx="840" cy="164" r="10" fill="none" stroke="#A64B2A" stroke-width="0.6" opacity="0.5"/>
+    <text x="440" y="60" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="bold" letter-spacing="3" fill="#2B2318">CERTIFICATE OF TESTING</text>
+    <line x1="250" y1="72" x2="630" y2="72" stroke="#A64B2A" stroke-width="1"/>
+    <text x="440" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="15" fill="#8B6F47">Awarded for QA &amp; documentation on LocArena — UAS PPLW Praktikum</text>
+    <text x="440" y="128" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" letter-spacing="1" fill="#2B2318">65 FEATURE TESTS   ·   12 UNIT TESTS   ·   15 MIGRATIONS   ·   ERD &amp; DOCKER</text>
+    <text x="440" y="158" text-anchor="middle" font-family="'Courier New',monospace" font-size="11" letter-spacing="1.6" fill="#A64B2A">FILED BY MUHAMMAD FARREL NAJWAN   ·   VERIFIED IN THE FIELD</text>
+    <g transform="translate(770,140) rotate(-14)">
+      <circle r="34" fill="none" stroke="#A64B2A" stroke-width="2.4"/>
+      <circle r="28" fill="none" stroke="#A64B2A" stroke-width="0.9" stroke-dasharray="3 2"/>
+      <text y="-2" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#A64B2A">PASSED</text>
+      <text y="14" text-anchor="middle" font-family="'Courier New',monospace" font-size="9" fill="#A64B2A">QA · DOCS</text>
+    </g>
+  </svg>
