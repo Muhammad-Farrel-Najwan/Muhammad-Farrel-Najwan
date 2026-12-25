@@ -1,53 +1,40 @@
 <div align="center">
 
-<pre>
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║     T H E   F A R R E L   C H R O N I C L E                           ║
-║     ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─   ║
-║     Field notes from an Informatics student · Indonesia 🇮🇩           ║
-║     Vol. I  ·  Est. 2025  ·  Printer-friendly, bug-tolerant           ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-</pre>
-
-![Edition](https://img.shields.io/badge/Edition-Vol.%20I-F4ECD8?style=flat-square&labelColor=8B6F47)
-![Status](https://img.shields.io/badge/Status-Open%20to%20collaborate-C9973F?style=flat-square&labelColor=2B2318)
-![Base](https://img.shields.io/badge/Base-Indonesia-A64B2A?style=flat-square&labelColor=2B2318)
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/masthead.svg" alt="The Farrel Chronicle — vintage masthead" width="100%" />
 
 </div>
 
----
+| `VOL. I · NO. 01` | `INDEX` | `EST. 2025` |
+| :--- | :---: | ---: |
+| Field notes from an Informatics student · Indonesia | [I. About](#i-front-page--about-me) · [II. Notes](#ii-field-notes--now--next) · [III. Apparatus](#iii-apparatus--tools-on-the-bench) · [IV. Clippings](#iv-press-clippings--selected-works) · [V. Trail](#v-contribution-trail) · [VI. Correspondence](#vi-correspondence) | Printed on demand |
 
-## I. Front Page — About Me
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-<div style="background-color:#F4ECD8; color:#2B2318; padding:18px 22px; border:2px solid #8B6F47;">
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-about.svg" alt="I. Front Page — About Me" width="100%" />
 
-Halo, saya **Muhammad Farrel Najwan** — mahasiswa Informatika yang sedang belajar membangun aplikasi web yang *benar-benar jalan*, bukan cuma jalan di tutorial.
+<div align="center">
 
-Saya paling nyaman di bagian **QA & dokumentasi**, logika database, dan "bikin aplikasi tetap waras saat di-deploy": menulis pengujian otomatis, merapikan ERD, menyiapkan Docker, dan memastikan tiap fitur punya catatan yang jelas. Sisanya? Saya belajar sambil nyicil, dan menuliskannya di sini.
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/stamp-qa.svg" alt="QA and documentation verified stamp" width="150" />
 
+</div>
+
+> **EDITOR'S NOTE** — Halo, saya **Muhammad Farrel Najwan**, mahasiswa Informatika yang sedang belajar membangun aplikasi web yang *benar-benar jalan*, bukan cuma jalan di tutorial. Saya paling nyaman di bagian **QA & dokumentasi**, logika database, dan "bikin aplikasi tetap waras saat di-deploy": menulis pengujian otomatis, merapikan ERD, menyiapkan Docker, dan memastikan tiap fitur punya catatan yang jelas. Sisanya? Saya belajar sambil nyicil, dan menuliskannya di sini.
+>
 > *"cuman bisa pake ai"* — dulu cuma joke di bio, sekarang jadi pengingat: AI boleh bantu mengetik, tapi yang bertanggung jawab tetap manusia yang menguji. 🖋️
 
-</div>
+<pre>
+┌──────────────────────────────────────────────────────────────────────────┐
+│  INDEX CARD · NO. 434251078 · FILED UNDER: INFORMATICS / QA &amp; DOCS   │
+│  Name     : Muhammad Farrel Najwan                                       │
+│  Base     : Indonesia                                                    │
+│  Method   : Build → test → document → repeat                             │
+│  Motto    : Tulis yang jujur, uji yang dibuat, simpan catatannya.        │
+└──────────────────────────────────────────────────────────────────────────┘
+</pre>
 
-<br/>
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-```js
-// index-card.txt · farrel@notebook
-const farrel = {
-  name: "Muhammad Farrel Najwan",
-  role: "Informatics Student · QA & Documentation · DB-minded Builder",
-  base: "Indonesia",
-  currently: "Laravel 13 · PHP · PostgreSQL · MySQL · Docker",
-  method: "Build → test → document → repeat",
-  motto: "Tulis yang jujur, uji yang dibuat, simpan catatannya."
-};
-```
-
----
-
-## II. Field Notes — Now & Next
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-notes.svg" alt="II. Field Notes — Now & Next" width="100%" />
 
 | Kolom | Catatan |
 | :--- | :--- |
@@ -57,11 +44,11 @@ const farrel = {
 | 👯 **Open to** | Kolaborasi praktikum, proyek kampus, dan kontribusi ke dokumentasi / open-source ramah pemula |
 | 💬 **Ask me about** | LocArena, RedStock, setup Docker Laravel, atau gimana cara nulis 65 *feature test* tanpa gila |
 
----
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-## III. Apparatus — Tools on the Bench
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-apparatus.svg" alt="III. Apparatus — Tools on the Bench" width="100%" />
 
-*Hanya yang benar-benar terpakai di dua repo di bawah ini — bukan daftar wishlist.*
+*Hanya yang benar-benar terpakai di dua kliping di bawah ini — bukan daftar wishlist.*
 
 | Alat | Dipakai untuk | Jejak |
 | :--- | :--- | :--- |
@@ -74,47 +61,33 @@ const farrel = {
 | **PHPUnit 12** | 65 *feature test* + 12 *unit test* | LocArena, RedStock |
 | **Git · GitHub · Railway** | Version control & deployment | Keduanya |
 
----
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-## IV. Catalogue of Works
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-works.svg" alt="IV. Press Clippings — Selected Works" width="100%" />
 
-> Dua entri nyata dari rak praktikum. Tanpa placeholder, tanpa project bayangan.
+[![LocArena — press clipping № 01](https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/card-locarena.svg)](https://github.com/Muhammad-Farrel-Najwan/pplw-praktikum)
 
-### № 01 · LocArena
+[📖 Buka repo `pplw-praktikum`](https://github.com/Muhammad-Farrel-Najwan/pplw-praktikum) · [🚀 Live demo `locarena.up.railway.app`](https://locarena.up.railway.app)
 
-`pplw-praktikum` · Proyek UAS PPLW Praktikum
+<br/>
 
-[![Stars](https://img.shields.io/github/stars/Muhammad-Farrel-Najwan/pplw-praktikum?style=flat-square&labelColor=2B2318&color=C9973F&logo=github&logoColor=F4ECD8)](https://github.com/Muhammad-Farrel-Najwan/pplw-praktikum) ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=flat-square&labelColor=2B2318) ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&labelColor=2B2318) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?style=flat-square&labelColor=2B2318) ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&labelColor=2B2318)
+[![RedStock — press clipping № 02](https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/card-redstock.svg)](https://github.com/Muhammad-Farrel-Najwan/Pbd-Praktikum)
 
-Platform booking lapangan olahraga (futsal, badminton, basket, tenis, voli) dengan tiga peran: penyewa, pemilik venue, dan admin. Pencarian wilayah bertingkat, cek ketersediaan slot per jam, pembayaran dengan batas **15 menit**, dan pencegahan *double booking* lewat constraint database.
+[📖 Buka repo `Pbd-Praktikum`](https://github.com/Muhammad-Farrel-Najwan/Pbd-Praktikum)
 
-**Bagian yang saya kerjakan:** QA & dokumentasi — 65 *feature test* + 12 *unit test*, ERD & README, `Dockerfile` multi-stage + `docker-compose.yml`, master data wilayah, serta halaman laporan & rekap agregat.
+<br/>
 
-[📖 Buka repo](https://github.com/Muhammad-Farrel-Najwan/pplw-praktikum) · [🚀 Live demo](https://locarena.up.railway.app)
+<pre>
+┌──────────────────────────────────────────────────────────────────────────┐
+│  CLASSIFIEDS · № 03 · NEXT ON THE SHELF                                  │
+│  Sedang ditulis. Kalau ada project baru yang sudah benar-benar jadi,     │
+│  entri ini akan diganti — bukan diisi project bayangan.                  │
+└──────────────────────────────────────────────────────────────────────────┘
+</pre>
 
----
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-### № 02 · RedStock
-
-`Pbd-Praktikum` · Praktikum Pemrograman Basis Data
-
-[![Stars](https://img.shields.io/github/stars/Muhammad-Farrel-Najwan/Pbd-Praktikum?style=flat-square&labelColor=2B2318&color=C9973F&logo=github&logoColor=F4ECD8)](https://github.com/Muhammad-Farrel-Najwan/Pbd-Praktikum) ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=flat-square&labelColor=2B2318) ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&labelColor=2B2318) ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=flat-square&labelColor=2B2318) ![Blade](https://img.shields.io/badge/Blade-Tailwind-F24E1E?style=flat-square&labelColor=2B2318)
-
-Aplikasi manajemen stok & transaksi penjualan toko merchandise: pengadaan → approval → penerimaan → penjualan kasir → retur, dengan **kartu stok yang tercatat otomatis dari trigger database** dan kontrol akses lima peran.
-
-**Sorotan teknis:** `fn_hitung_ppn`, `fn_hitung_harga_jual`, lima *stored procedure* transaksi yang idempotent, dan skema SQL yang bisa diimpor langsung ke MySQL / Railway.
-
-[📖 Buka repo](https://github.com/Muhammad-Farrel-Najwan/Pbd-Praktikum)
-
----
-
-| № 03 · Next on the shelf |
-| :--- |
-| *Sedang ditulis.* Kalau ada project baru yang sudah benar-benar jadi, entri ini akan diganti — bukan diisi project bayangan. |
-
----
-
-## V. Contribution Trail
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-trail.svg" alt="V. Contribution Trail" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/output/github-contribution-grid-snake-dark.svg" />
@@ -130,9 +103,9 @@ Aplikasi manajemen stok & transaksi penjualan toko merchandise: pengadaan → ap
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/divider.svg" alt="Ornamental divider" width="100%" />
 
-## VI. Correspondence
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/banner-contact.svg" alt="VI. Correspondence" width="100%" />
 
 <div align="center">
 
@@ -147,16 +120,6 @@ Aplikasi manajemen stok & transaksi penjualan toko merchandise: pengadaan → ap
 
 </div>
 
----
+<br/>
 
-<div align="center">
-
-<pre>
- ┌──────────────────────────────────────────────────────────┐
- │  ◈  THE FARREL CHRONICLE  ·  COLOPHON                    │
- │  Typeset in Markdown & coffee. Ink: sepia. Paper: aged.  │
- │  No neon was harmed in the making of this profile.       │
- └──────────────────────────────────────────────────────────┘
-</pre>
-
-</div>
+<img src="https://raw.githubusercontent.com/Muhammad-Farrel-Najwan/Muhammad-Farrel-Najwan/main/assets/colophon.svg" alt="The Farrel Chronicle colophon" width="100%" />
